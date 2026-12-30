@@ -1,0 +1,13 @@
+queue = []
+queue.append("Pawan")
+queue.append("Vaishnavee")
+queue.append("Adithya")
+first_serve = queue.pop(0)
+print("First Served:", first_serve)
+print("Current Queue:", queue)
+queue.insert(0,"VIP")
+print("After Insertion of VIP:",queue)
+q = queue.copy()
+q.append("Aarya")
+print("Original Queue:",queue)
+print("Copied Queue:",q)
